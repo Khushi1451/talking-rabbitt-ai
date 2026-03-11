@@ -1,0 +1,9 @@
+Region,Product,Revenue,Quarter
+North,A,12000,Q1
+South,B,9000,Q1
+East,A,10000,Q1
+West,C,15000,Q1
+North,B,14000,Q2
+South,A,8000,Q2
+East,C,11000,Q2
+West,B,16000,Q2
